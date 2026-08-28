@@ -6,3 +6,4 @@
 CLAUDE.md
 tools/AppIcon.png
 tools/*.iconset/
+.env
